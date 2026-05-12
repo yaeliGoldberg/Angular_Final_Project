@@ -1,0 +1,19 @@
+<div *ngIf="lesson">
+
+  <h2>{{ lesson.name }}</h2>
+
+  <p>מורה: {{ lesson.teacher }}</p>
+
+  <p>יום: {{ lesson.day }}</p>
+
+  <p>שעה: {{ lesson.hour }}</p>
+
+  <p>מחיר: {{ lesson.price }} ₪</p>
+
+  <p>תאריך התחלה: {{ lesson.startDate }}</p>
+
+</div>
+
+<div *ngIf="!lesson">
+  <p>שיעור לא נמצא</p>
+</div>

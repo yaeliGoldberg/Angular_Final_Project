@@ -1,0 +1,8 @@
+.lessons-list-component {
+  padding: 16px;
+}
+.lessons-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}

@@ -1,0 +1,10 @@
+<h2>רשימת שיעורים</h2>
+
+<div class="lessons-container">
+
+  <app-lesson-card
+    *ngFor="let lesson of lessons_"
+    [lesson]="lesson">
+  </app-lesson-card>
+
+</div>

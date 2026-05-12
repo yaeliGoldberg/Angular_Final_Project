@@ -1,0 +1,13 @@
+.lesson-card-component {
+  padding: 16px;
+}
+.card {
+  border: 1px solid rgb(229, 132, 132);
+  padding: 15px;
+  width: 220px;
+  border-radius: 10px;
+}
+
+.started {
+  background-color: rgb(228, 199, 222);
+}

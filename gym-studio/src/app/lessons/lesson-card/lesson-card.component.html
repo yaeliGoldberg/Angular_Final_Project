@@ -1,0 +1,9 @@
+<div class="card"  [class.started]="hasStarted()">
+
+  <h3>{{ lesson.name }}</h3>
+
+  <p>יום: {{ lesson.day }} | שעה: {{ lesson.hour }}</p>
+
+  <button (click)="openDetails()">פרטים</button>
+
+</div>
